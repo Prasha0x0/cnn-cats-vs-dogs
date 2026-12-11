@@ -1,0 +1,12 @@
+# datasets and model weights stay out of git (download them, see each README)
+data/
+*/data/
+*.pt
+*.pth
+*.joblib
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+run.log
+.env

@@ -1,0 +1,19 @@
+{
+  "images_used": 4000,
+  "broken_files_skipped": 0,
+  "split": {
+    "train": 2800,
+    "val": 600,
+    "test": 600
+  },
+  "img_size": 96,
+  "models": {
+    "SimpleCNN (from scratch)": {
+      "test_accuracy": 0.7517
+    },
+    "ResNet18 (transfer learning)": {
+      "test_accuracy": 0.9433
+    }
+  },
+  "best_model": "ResNet18 (transfer learning)"
+}
